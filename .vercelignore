@@ -1,0 +1,23 @@
+# Ignore everything
+*
+
+# Allow these files and directories
+!public/**/*
+!bootstrap/cache/.gitkeep
+!storage/**/*
+!app/**/*
+!config/**/*
+!database/**/*
+!resources/**/*
+!routes/**/*
+!vendor/**/*
+!composer.json
+!composer.lock
+!server.php
+!vercel.json
+!vercel.php
+!.htaccess
+!web.config
+!artisan
+!package.json
+!vite.config.js
